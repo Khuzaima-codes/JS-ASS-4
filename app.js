@@ -35,8 +35,61 @@
 // }
 
 // Q6
-// var types = ["Counting", ""]
-// document.write("<b>Counting</b> <br> <br>");
-// for (let i = 1; i <= 15; i++) {
-//     document.write(i, ",");
+
+// var numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20];
+// var num = "";
+// var len = numbers.length;
+// a)
+// for (let i = 0; i < 15; i++) {
+//     var num = num + numbers[i];
 // }
+// document.write("Counting: <br><br>", num, "<br><br>");
+
+// b)
+// for (let i = 9; i >= 0; i--) {
+//     var num = num + numbers[i];
+// }
+// document.write("Reverse Counting: <br><br>", num);
+
+// c)
+// for (let i = 0; i < len; i++) {
+//     if (numbers[i] % 2 == 0) {
+//         var num = num + numbers[i] + ", ";
+
+//     }
+// document.write("Even: <br><br>", num);
+// }
+
+
+// d)
+// for (let i = 0; i < len; i++) {
+//     if (numbers[i] % 2 !== 0) {
+//         var num = num + numbers[i] + ", ";
+//     }
+// }
+// document.write("Odd: <br><br>", num);
+
+// e)
+// for (let i = 0; i < len; i++) {
+//     if (numbers[i] % 2 == 0) {
+//         var num = num + numbers[i] + "k, ";
+//     }
+// }
+// document.write("Series: <br><br>", num);
+
+// Q8
+// var numbers = [24, 53, 78, 91, 12];
+// const largestNumber = Math.max(...numbers);
+// document.write("array items: ", numbers, "<br> the largest number is ", largestNumber);
+
+// Q9
+// var numbers = [24, 53, 78, 91, 12];
+// const smallestNumber = Math.min(...numbers);
+// document.write("array items: ", numbers, "<br> the smallest number is ", smallestNumber);
+
+// Q10
+// var multiples = "";
+// for (let i = 1; i <= 20; i++) {
+//     var multiples = multiples + (5 * i) + ", ";
+// }
+// document.write(multiples);
